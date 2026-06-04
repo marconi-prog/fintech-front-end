@@ -1,4 +1,4 @@
-# AppName — Mobile UI
+# fintech — Mobile UI
 
 A **Mobile UI** built with **React Native** and **Expo**, featuring 5 screens with a modern dark mode design.
 
