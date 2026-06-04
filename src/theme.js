@@ -1,0 +1,16 @@
+export const C = {
+  bg: '#0E0E12',
+  surface: '#16161C',
+  card: '#1E1E26',
+  border: '#2A2A36',
+  accent: '#7C6FF7',
+  accentLight: '#9D98F9',
+  accentDim: 'rgba(124, 111, 247, 0.15)',
+  text: '#F0EFF8',
+  textMuted: '#8A8A9A',
+  textDim: '#55556A',
+  success: '#34D399',
+  danger: '#F87171',
+  dangerDim: 'rgba(248, 113, 113, 0.12)',
+  warning: '#FBBF24',
+};
